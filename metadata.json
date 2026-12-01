@@ -1,0 +1,6 @@
+{
+  "name": "PlumaTsuki PC",
+  "description": "Офлайн персональний медіа-архів для ігор, книг, фільмів, серіалів, аніме та манги з повною сумісністю JSON v3.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
